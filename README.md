@@ -11,6 +11,10 @@
 
 Yuan Lin, Fang Zhou, Xihui Wang, Yaju Guo, Weiguo Chen. "Effect of the index of cardiac electrophysiological balance on major adverse cardiovascular events in patients with diabetes complicated with coronary heart disease". *PeerJ* 11, e15969 (2023). DOI: [10.7717/peerj.15969](https://doi.org/10.7717/peerj.15969). Europe PMC: [PMC10561639](https://europepmc.org/article/PMC/PMC10561639).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 The values are in Supplemental Information 1, `peerj-11-15969-s001.xlsx`, sheet `Sheet1`: 165 rows (IDs `ICEB 1-1` to `ICEB 3-62`), 10 data columns, and a legend row under the header. The supplement is titled "Supplemental Information 1 Raw data." The Data Availability statement says "The raw data is available in the Supplemental Files." The legend row says, for Age, "Accurate to the present day, ensuring that the data remains a continuous variable." (from the spreadsheet, not the article), and "1: Male; 0: Female" for Gender.
@@ -156,7 +160,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding). "This work was supported by Key R & D projects of science and Technology Department of Shaanxi Province—General Projects (2018SF-114), the Key R & D projects of science and Technology Department of Shaanxi Province—General Projects (2019JM-136) and the Hospital Natural Science Project (2019KY0106). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
